@@ -1,0 +1,8 @@
+[{
+  "modid": "kf20radar",
+  "name": "KF20 Radar",
+  "description": "BedWars opponent stats and threat alerts for PikaNetwork.",
+  "version": "${version}",
+  "mcversion": "1.8.9",
+  "authorList": ["KF20"]
+}]
